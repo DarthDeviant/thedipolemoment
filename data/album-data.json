@@ -1,17 +1,17 @@
 {
   "cover": "smol.jpg",
-  "name": "Arcs In Salix",
+  "name": "Willow",
   "year": "2025",
   "tracks": [
     { "title": "Wanderer", "file": "Wanderer.mp3", "duration" : "142"},
     { "title": "Transpose", "file": "transpose.mp3", "duration" : "158"},
     { "title": "Defined", "file": "Earcandy remixed.mp3", "duration" : "144"},
-    { "title": "Decibels", "file": "decibels.mp3", "duration" : "106"},
+    { "title": "Sounds", "file": "decibels.mp3", "duration" : "106"},
     { "title": "Yves", "file": "yves.mp3", "duration" : "019"},
-    { "title": "Immature", "file": "final.mp3", "duration" : "144"},
+    { "title": "Spin", "file": "final.mp3", "duration" : "144"},
     { "title": "I Feel Like", "file": "I Feel Like(better timing).mp3", "duration" : "179"},
     { "title": "May", "file": "finaltrack.mp3", "duration" : "218"},
-    { "title": "Disposable", "file": "Project_1(finished).mp3", "duration" : "151"},
+    { "title": "Vinyl", "file": "Project_1(finished).mp3", "duration" : "151"},
     { "title": "25", "file": "25.mp3", "duration" : "192"}
   ]
 }
