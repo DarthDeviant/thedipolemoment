@@ -71,11 +71,29 @@ main{display:block;max-width:520px;padding-top:32px}
 .transport{gap:1px}.playing img{width:42px}.playing{gap:8px;font-size:14px}
 footer{padding-top:12px}.tools{gap:4px}
 }
+nav{display:flex;gap:6px;margin-left:auto;margin-right:22px}
+nav a{padding:12px 18px;border-radius:32px;text-decoration:none;color:inherit;font-weight:600;font-size:15px}
+nav a:hover{background:#71958124}
+nav a[aria-current]{background:var(--ink);color:white}
+body.second{--ink:#202939;--muted:#505366;--acid:#ffcee2;background:radial-gradient(ellipse at 10% 30%,#e9cfda,transparent 60%),#eff4f3}
+.second footer{background:#18202d}
+.second .row[aria-current=true]{background:#e4cad7}
+.second .section svg{display:none}
+.second .meta{font-family:Arial,sans-serif;font-size:15px}
+@media(max-width:800px){
+ header{height:auto;padding:10px 0 12px;flex-wrap:wrap;row-gap:10px}
+ nav{order:3;width:100%;margin:0}
+ nav a{text-align:center;flex:1;padding:13px 0;font-size:14px}
+}
 </style>
 </head>
 <body>
 <header>
 <div class="brand"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M2 15v6m5-11v16M12 5v26m5-20v14m5-10v6m5-12v18m5-23v28m5-20v12"/></svg>Dipole Moment</div>
+<nav aria-label="Albums">
+<a id="salix" href="./">Willow</a>
+<a id="indifference" href="?album=indifference">Indifference</a>
+</nav>
 <div class="tools"><button id="share" aria-label="Share album"></button></div>
 </header>
 <main>
@@ -114,6 +132,10 @@ footer{padding-top:12px}.tools{gap:4px}
 <script>
 const $ = id => document.getElementById(id)
 const audio = $('audio')
+const second = new URLSearchParams(location.search).get('album')==='indifference'
+document.body.classList.toggle('second',second)
+$(second?'indifference':'salix').setAttribute('aria-current','page')
+const directory = second?'always-remember-you/':'tracks/'
 const icons = {
   play:'M6 4v16l13-8Z', pause:'M6 5h3v14H6zM15 5h3v14h-3z',
   prev:'M5 5v14M19 5v14L8 12Z', next:'M19 5v14M5 5v14l11-7Z',
@@ -151,19 +173,20 @@ function sync(){
 }
 function progress(){
   const ready=Number.isFinite(audio.duration)
-  const duration=ready?audio.duration:Number(tracks[current].duration)
+  const duration=ready?audio.duration:Number(tracks[current].duration || 0)
   $('seek').disabled=!ready
   $('seek').max=duration
   $('seek').value=audio.currentTime
   $('elapsed').textContent=time(audio.currentTime)
-  $('length').textContent=time(duration)
+  $('length').textContent=duration?time(duration):'–:––'
+  if(second && ready) $('list').children[current].lastChild.textContent=time(duration)
 }
 async function start(i){
   if(!tracks.length)return
   if(i!==current || !audio.src || audio.error){
     current=i
     $('title').textContent=tracks[i].title
-    audio.src='tracks/'+encodeURIComponent(tracks[i].file)
+    audio.src=directory+encodeURIComponent(tracks[i].file)
     progress()
   }
   try{await audio.play()}
@@ -235,7 +258,7 @@ document.addEventListener('keydown',e=>{
   e.preventDefault()
 })
 async function load(){
-  const response=await fetch('data/album-data.json')
+  const response=await fetch(second?'data/indifference.json':'data/album-data.json')
   if(!response.ok)throw Error()
   const data=await response.json()
   tracks=data.tracks
@@ -243,8 +266,8 @@ async function load(){
   $('album').textContent=$('record').textContent=data.name
   $('title').textContent=tracks[0].title
   for(const id of ['cover','large','thumb'])$(id).src=data.cover
-  const total=tracks.reduce((sum,t)=>sum+Number(t.duration),0)
-  $('meta').textContent=[data.year,tracks.length+' tracks',Math.floor(total/60)+' min '+total%60+' sec'].join(' · ')
+  const total=tracks.reduce((sum,t)=>sum+Number(t.duration||0),0)
+  $('meta').textContent=second ? data.artist+' · '+tracks.length+' tracks' : [data.year,tracks.length+' tracks',Math.floor(total/60)+' min '+total%60+' sec'].join(' · ')
   favoriteKey='favorite:'+data.name
   try{$('heart').ariaPressed=localStorage.getItem(favoriteKey)||'false'}catch{}
   tracks.forEach((track,i)=>{
@@ -253,7 +276,7 @@ async function load(){
     row.className='row'
     row.innerHTML='<span class="num"></span><span></span><span class="duration"></span>'
     row.children[1].textContent=track.title
-    row.lastChild.textContent=time(Number(track.duration))
+    if(track.duration) row.lastChild.textContent=time(Number(track.duration))
     row.onclick=()=>i===current?toggle():start(i)
     $('list').append(row)
   })

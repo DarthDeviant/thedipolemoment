@@ -1,0 +1,51 @@
+{
+  "name": "Indifference",
+  "artist": "Always Remember You",
+  "cover": "always-remember-you/cover.png",
+  "tracks": [
+    {
+      "file": "Some.mp3",
+      "title": "Teardrops"
+    },
+    {
+      "file": "orange.mp3",
+      "title": "RAGE"
+    },
+    {
+      "file": "BELIEVE.mp3",
+      "title": "Believe"
+    },
+    {
+      "file": "Mello.mp3",
+      "title": "Melodramatic"
+    },
+    {
+      "file": "A$VP_2.mp3",
+      "title": "Indifference"
+    },
+    {
+      "file": "Retro.mp3",
+      "title": "Vans"
+    },
+    {
+      "file": "5AM.mp3",
+      "title": "5AM"
+    },
+    {
+      "file": "Reasons (3).mp3",
+      "title": "Reasons"
+    },
+    {
+      "file": "Perrier.mp3",
+      "title": "Perrier"
+    },
+    {
+      "file": "interlude.mp3",
+      "title": "Interlude"
+    },
+    {
+      "file": "Nisha (final).mp3",
+      "title": "Nisha"
+    }
+  ]
+}
