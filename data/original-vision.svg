@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#fe542a"/><stop offset="1" stop-color="#ffd397"/></linearGradient>
+  <radialGradient id="sun" cx=".6" cy=".34" r=".7"><stop stop-color="#fff9c2"/><stop offset="1" stop-color="#ff812a"/></radialGradient>
+  <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#fff" opacity=".23"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+<circle cx="400" cy="400" r="265" fill="url(#sun)"/>
+<g fill="none" stroke="#471520" stroke-width="3">
+  <path d="M-10 330 Q180 740 420 438 T810 490"/>
+  <path d="M-10 342 Q180 744 420 447 T810 499"/>
+  <path d="M-10 354 Q180 748 420 456 T810 508"/>
+  <path d="M-10 366 Q180 752 420 465 T810 517"/>
+  <path d="M-10 378 Q180 756 420 474 T810 526"/>
+  <path d="M-10 390 Q180 760 420 483 T810 535"/>
+  <path d="M-10 402 Q180 764 420 492 T810 544"/>
+  <path d="M-10 414 Q180 768 420 501 T810 553"/>
+  <path d="M-10 426 Q180 772 420 510 T810 562"/>
+  <path d="M-10 438 Q180 776 420 519 T810 571"/>
+  <path d="M-10 450 Q180 780 420 528 T810 580"/>
+  <path d="M-10 462 Q180 784 420 537 T810 589"/>
+  <path d="M-10 474 Q180 788 420 546 T810 598"/>
+  <path d="M-10 486 Q180 792 420 555 T810 607"/>
+  <path d="M-10 498 Q180 796 420 564 T810 616"/>
+  <path d="M-10 510 Q180 800 420 573 T810 625"/>
+  <path d="M-10 522 Q180 804 420 582 T810 634"/>
+  <path d="M-10 534 Q180 808 420 591 T810 643"/>
+  <path d="M-10 546 Q180 812 420 600 T810 652"/>
+  <path d="M-10 558 Q180 816 420 609 T810 661"/>
+  <path d="M-10 570 Q180 820 420 618 T810 670"/>
+  <path d="M-10 582 Q180 824 420 627 T810 679"/>
+  <path d="M-10 594 Q180 828 420 636 T810 688"/>
+  <path d="M-10 606 Q180 832 420 645 T810 697"/>
+  <path d="M-10 618 Q180 836 420 654 T810 706"/>
+  <path d="M-10 630 Q180 840 420 663 T810 715"/>
+  <path d="M-10 642 Q180 844 420 672 T810 724"/>
+  <path d="M-10 654 Q180 848 420 681 T810 733"/>
+  <path d="M-10 666 Q180 852 420 690 T810 742"/>
+  <path d="M-10 678 Q180 856 420 699 T810 751"/>
+  <path d="M-10 690 Q180 860 420 708 T810 760"/>
+  <path d="M-10 702 Q180 864 420 717 T810 769"/>
+  <path d="M-10 714 Q180 868 420 726 T810 778"/>
+  <path d="M-10 726 Q180 872 420 735 T810 787"/>
+  <path d="M-10 738 Q180 876 420 744 T810 796"/>
+  <path d="M-10 750 Q180 880 420 753 T810 805"/>
+  <path d="M-10 762 Q180 884 420 762 T810 814"/>
+  <path d="M-10 774 Q180 888 420 771 T810 823"/>
+  <path d="M-10 786 Q180 892 420 780 T810 832"/>
+  <path d="M-10 798 Q180 896 420 789 T810 841"/>
+</g>
+<path fill="url(#lines)" d="M0 0H800V800H0Z"/>
+<g fill="#32151d" font-family="Arial,sans-serif"><text x="38" y="88" font-size="72" letter-spacing="-4" font-weight="bold">ORIGINAL VISION</text>
+<text x="758" y="80" text-anchor="end" font-size="22">2025-2026</text></g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "name": "Original Vision",
+  "year": "2025-2026",
+  "cover": "data/original-vision.svg",
+  "tracks": [
+    {
+      "title": "SOMEDAY",
+      "duration": 177
+    },
+    {
+      "title": "Rage*",
+      "duration": 153
+    },
+    {
+      "title": "BELIEVE",
+      "duration": 175
+    },
+    {
+      "title": "THERE FOR YOU",
+      "duration": 182
+    },
+    {
+      "title": "ORIGINAL VISION",
+      "duration": 189
+    },
+    {
+      "title": "WELL, YOU",
+      "duration": 102
+    },
+    {
+      "title": "REASONS",
+      "duration": 145
+    },
+    {
+      "title": "HOME",
+      "duration": 149
+    },
+    {
+      "title": "Interval*",
+      "duration": 29
+    },
+    {
+      "title": "TURN BACK TIME",
+      "duration": 161
+    }
+  ]
+}

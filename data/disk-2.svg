@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#151639"/><stop offset="1" stop-color="#777ff7"/></linearGradient>
+  <radialGradient id="sun" cx=".6" cy=".34" r=".7"><stop stop-color="#efffd1"/><stop offset="1" stop-color="#4eaff7"/></radialGradient>
+  <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#fff" opacity=".23"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+<circle cx="400" cy="400" r="216" fill="url(#sun)"/>
+<g fill="none" stroke="#b5ffed" stroke-width="3">
+  <ellipse cx="400" cy="400" rx="250" ry="42" transform="rotate(-58 400 400)"/>
+  <ellipse cx="400" cy="400" rx="254" ry="45" transform="rotate(-56 400 400)"/>
+  <ellipse cx="400" cy="400" rx="258" ry="48" transform="rotate(-54 400 400)"/>
+  <ellipse cx="400" cy="400" rx="262" ry="51" transform="rotate(-52 400 400)"/>
+  <ellipse cx="400" cy="400" rx="266" ry="54" transform="rotate(-50 400 400)"/>
+  <ellipse cx="400" cy="400" rx="270" ry="57" transform="rotate(-48 400 400)"/>
+  <ellipse cx="400" cy="400" rx="274" ry="60" transform="rotate(-46 400 400)"/>
+  <ellipse cx="400" cy="400" rx="278" ry="63" transform="rotate(-44 400 400)"/>
+  <ellipse cx="400" cy="400" rx="282" ry="66" transform="rotate(-42 400 400)"/>
+  <ellipse cx="400" cy="400" rx="286" ry="69" transform="rotate(-40 400 400)"/>
+  <ellipse cx="400" cy="400" rx="290" ry="72" transform="rotate(-38 400 400)"/>
+  <ellipse cx="400" cy="400" rx="294" ry="75" transform="rotate(-36 400 400)"/>
+  <ellipse cx="400" cy="400" rx="298" ry="78" transform="rotate(-34 400 400)"/>
+  <ellipse cx="400" cy="400" rx="302" ry="81" transform="rotate(-32 400 400)"/>
+  <ellipse cx="400" cy="400" rx="306" ry="84" transform="rotate(-30 400 400)"/>
+  <ellipse cx="400" cy="400" rx="310" ry="87" transform="rotate(-28 400 400)"/>
+  <ellipse cx="400" cy="400" rx="314" ry="90" transform="rotate(-26 400 400)"/>
+  <ellipse cx="400" cy="400" rx="318" ry="93" transform="rotate(-24 400 400)"/>
+  <ellipse cx="400" cy="400" rx="322" ry="96" transform="rotate(-22 400 400)"/>
+  <ellipse cx="400" cy="400" rx="326" ry="99" transform="rotate(-20 400 400)"/>
+  <ellipse cx="400" cy="400" rx="330" ry="102" transform="rotate(-18 400 400)"/>
+  <ellipse cx="400" cy="400" rx="334" ry="105" transform="rotate(-16 400 400)"/>
+  <ellipse cx="400" cy="400" rx="338" ry="108" transform="rotate(-14 400 400)"/>
+  <ellipse cx="400" cy="400" rx="342" ry="111" transform="rotate(-12 400 400)"/>
+  <ellipse cx="400" cy="400" rx="346" ry="114" transform="rotate(-10 400 400)"/>
+  <ellipse cx="400" cy="400" rx="350" ry="117" transform="rotate(-8 400 400)"/>
+  <ellipse cx="400" cy="400" rx="354" ry="120" transform="rotate(-6 400 400)"/>
+  <ellipse cx="400" cy="400" rx="358" ry="123" transform="rotate(-4 400 400)"/>
+  <ellipse cx="400" cy="400" rx="362" ry="126" transform="rotate(-2 400 400)"/>
+  <ellipse cx="400" cy="400" rx="366" ry="129" transform="rotate(0 400 400)"/>
+  <ellipse cx="400" cy="400" rx="370" ry="132" transform="rotate(2 400 400)"/>
+  <ellipse cx="400" cy="400" rx="374" ry="135" transform="rotate(4 400 400)"/>
+  <ellipse cx="400" cy="400" rx="378" ry="138" transform="rotate(6 400 400)"/>
+  <ellipse cx="400" cy="400" rx="382" ry="141" transform="rotate(8 400 400)"/>
+  <ellipse cx="400" cy="400" rx="386" ry="144" transform="rotate(10 400 400)"/>
+  <ellipse cx="400" cy="400" rx="390" ry="147" transform="rotate(12 400 400)"/>
+  <ellipse cx="400" cy="400" rx="394" ry="150" transform="rotate(14 400 400)"/>
+  <ellipse cx="400" cy="400" rx="398" ry="153" transform="rotate(16 400 400)"/>
+  <ellipse cx="400" cy="400" rx="402" ry="156" transform="rotate(18 400 400)"/>
+  <ellipse cx="400" cy="400" rx="406" ry="159" transform="rotate(20 400 400)"/>
+</g>
+<path fill="url(#lines)" d="M0 0H800V800H0Z"/>
+<g fill="#f4ffff" font-family="Arial,sans-serif"><text x="38" y="88" font-size="72" letter-spacing="-4" font-weight="bold">DISK 2</text>
+<text x="758" y="80" text-anchor="end" font-size="22">2026</text></g>
+</svg>

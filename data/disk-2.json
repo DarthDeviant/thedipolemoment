@@ -1,0 +1,39 @@
+{
+  "name": "DISK 2",
+  "year": "2026",
+  "cover": "data/disk-2.svg",
+  "tracks": [
+    {
+      "title": "EUCALYPTUS",
+      "duration": 26
+    },
+    {
+      "title": "ABOUT YOU",
+      "duration": 124
+    },
+    {
+      "title": "NEED SOME TIME",
+      "duration": 102
+    },
+    {
+      "title": "Loop 67*",
+      "duration": 101
+    },
+    {
+      "title": "Vicinity*",
+      "duration": 186
+    },
+    {
+      "title": "ON AND ON",
+      "duration": 68
+    },
+    {
+      "title": "THATS WHAT IS",
+      "duration": 105
+    },
+    {
+      "title": "Outro*",
+      "duration": 175
+    }
+  ]
+}
