@@ -1,3 +1,6 @@
 [submodule "always-remember-you"]
 	path = always-remember-you
 	url = https://github.com/DarthDeviant/Always-Remember-You.git
+[submodule "dawnsingle"]
+	path = dawnsingle
+	url = https://github.com/DarthDeviant/dawnsingle.git

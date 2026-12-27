@@ -186,7 +186,8 @@ async function start(i){
   if(i!==current || !audio.src || audio.error){
     current=i
     $('title').textContent=tracks[i].title
-    audio.src=directory+encodeURIComponent(tracks[i].file)
+    const folder=second && tracks[i].source==='dawnsingle' ? 'dawnsingle/' : directory
+    audio.src=folder+encodeURIComponent(tracks[i].file)
     progress()
   }
   try{await audio.play()}
